@@ -1,6 +1,6 @@
 # Cafetería La Taza Alegre · Sistema de pedidos y ventas
 
-Programa de consola (CLI) en **Python** con programación orientada a objetos y base de datos **MySQL 8** (compatible con MariaDB 10.6+). Permite al personal mantener el catálogo, tomar órdenes, avanzar su estado, registrar pagos y consultar informes de ventas.
+Programa de consola (CLI) en **Python** con programación orientada a objetos y base de datos **MySQL 8**. Permite al personal mantener el catálogo, tomar órdenes, avanzar su estado, registrar pagos y consultar informes de ventas.
 
 | Entregable | Ubicación |
 |---|---|
@@ -44,7 +44,7 @@ Arquitectura en capas: **`main.py` (presentación) → `servicios.py` (negocio) 
 
 ## 2. Requisitos
 
-- MySQL Server 8.0.16 o superior (o MariaDB 10.6+) y MySQL Workbench (u otro cliente).
+- MySQL Server 8.0.16 o superior y MySQL Workbench (u otro cliente).
 - Python 3.10 o superior.
 - `pip install -r requirements.txt`
 
@@ -209,4 +209,4 @@ python pruebas/ejecutar_pruebas.py
 
 El script ejecuta P01–P22 con la cuenta de aplicación, imprime cada resultado y guarda la salida en `docs/evidencias/salida_pruebas.txt`. Resultado: **22/22 aprobadas**. Detalle en [`docs/MATRIZ_PRUEBAS.md`](docs/MATRIZ_PRUEBAS.md).
 
-> Las evidencias incluidas se generaron con MariaDB 10.11 y Python 3.13. Los scripts usan solo sintaxis común a MySQL 8 y MariaDB (CHECK, JSON_TABLE, SIGNAL, triggers múltiples por evento).
+> Las evidencias incluidas (`docs/evidencias/salida_pruebas.txt`) se generaron en MySQL 8.0 con Python 3.13, usando la cuenta `cafeteria_app`: 22/22 aprobadas.
