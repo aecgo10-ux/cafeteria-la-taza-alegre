@@ -1,0 +1,402 @@
+========================================================================
+   CAFETERÍA LA TAZA ALEGRE · Sistema de pedidos y ventas
+========================================================================
+
+  Conectado como cafeteria_app@localhost
+
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción: 
+------------------------------------------------------------------------
+  PRODUCTOS
+------------------------------------------------------------------------
+  1. Ver catálogo completo
+  2. Ver productos disponibles para vender
+  3. Buscar producto
+  4. Registrar producto
+  5. Modificar producto (nombre, descripción, categoría, precio)
+  6. Desactivar / reactivar producto
+  0. Volver
+Seleccione una opción:   ID | Producto                  | Categoría         | Precio | Disp. | Vendible | Descripción                           
+  ---+---------------------------+-------------------+--------+-------+----------+---------------------------------------
+  11 | Bagel con queso crema     | Alimentos         | 55.00  | 1     | 1        | Bagel tostado con queso crema         
+  10 | Sándwich de jamón y queso | Alimentos         | 65.00  | 1     | 1        | Pan de caja, jamón, queso y verduras  
+  1  | Café americano            | Bebidas calientes | 35.00  | 1     | 1        | Café de grano, taza de 12 oz          
+  2  | Capuchino                 | Bebidas calientes | 48.00  | 1     | 1        | Espresso con leche vaporizada y espuma
+  4  | Chocolate caliente        | Bebidas calientes | 45.00  | 1     | 1        | Chocolate de mesa con leche           
+  3  | Té chai                   | Bebidas calientes | 40.00  | 1     | 1        | Té negro especiado con leche          
+  5  | Agua natural 600 ml       | Bebidas frías     | 18.00  | 1     | 1        | Botella de agua purificada            
+  6  | Frappé de moka            | Bebidas frías     | 62.00  | 1     | 1        | Café frío batido con chocolate        
+  7  | Limonada                  | Bebidas frías     | 30.00  | 1     | 1        | Limonada natural de 16 oz             
+  9  | Cuernito                  | Panadería         | 28.00  | 1     | 1        | Croissant de mantequilla              
+  8  | Pan dulce (concha)        | Panadería         | 22.00  | 1     | 1        | Concha de vainilla o chocolate        
+  12 | Ponche navideño           | Temporada         | 38.00  | 1     | 1        | Ponche caliente de frutas de temporada
+  13 | Rosca (rebanada)          | Temporada         | 32.00  | 1     | 1        | Rebanada de rosca de temporada        
+
+------------------------------------------------------------------------
+  PRODUCTOS
+------------------------------------------------------------------------
+  1. Ver catálogo completo
+  2. Ver productos disponibles para vender
+  3. Buscar producto
+  4. Registrar producto
+  5. Modificar producto (nombre, descripción, categoría, precio)
+  6. Desactivar / reactivar producto
+  0. Volver
+Seleccione una opción: 
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción: 
+  NUEVA ORDEN
+  Modalidad:
+   1. LOCAL
+   2. LLEVAR
+Seleccione: Número de mesa: 
+  Productos disponibles:
+  ID | Producto                  | Categoría         | Precio
+  ---+---------------------------+-------------------+-------
+  11 | Bagel con queso crema     | Alimentos         | 55.00 
+  10 | Sándwich de jamón y queso | Alimentos         | 65.00 
+  1  | Café americano            | Bebidas calientes | 35.00 
+  2  | Capuchino                 | Bebidas calientes | 48.00 
+  4  | Chocolate caliente        | Bebidas calientes | 45.00 
+  3  | Té chai                   | Bebidas calientes | 40.00 
+  5  | Agua natural 600 ml       | Bebidas frías     | 18.00 
+  6  | Frappé de moka            | Bebidas frías     | 62.00 
+  7  | Limonada                  | Bebidas frías     | 30.00 
+  9  | Cuernito                  | Panadería         | 28.00 
+  8  | Pan dulce (concha)        | Panadería         | 22.00 
+  12 | Ponche navideño           | Temporada         | 38.00 
+  13 | Rosca (rebanada)          | Temporada         | 32.00 
+
+  Borrador · LOCAL · Mesa 3
+  (sin resultados)
+  Total estimado: 0.00
+  [A] Agregar  [Q] Quitar  [L] Ver catálogo  [C] Continuar  [X] Cancelar
+  Opción: ID del producto: Cantidad: 
+  Borrador · LOCAL · Mesa 3
+  ID | Producto       | Cant. | Precio | Subtotal
+  ---+----------------+-------+--------+---------
+  1  | Café americano | 2     | 35.00  | 70.00   
+  Total estimado: 70.00
+  [A] Agregar  [Q] Quitar  [L] Ver catálogo  [C] Continuar  [X] Cancelar
+  Opción: ID del producto: Cantidad: 
+  Borrador · LOCAL · Mesa 3
+  ID | Producto           | Cant. | Precio | Subtotal
+  ---+--------------------+-------+--------+---------
+  1  | Café americano     | 2     | 35.00  | 70.00   
+  8  | Pan dulce (concha) | 1     | 22.00  | 22.00   
+  Total estimado: 92.00
+  [A] Agregar  [Q] Quitar  [L] Ver catálogo  [C] Continuar  [X] Cancelar
+  Opción: ID del producto: Cantidad: 
+  Borrador · LOCAL · Mesa 3
+  ID | Producto           | Cant. | Precio | Subtotal
+  ---+--------------------+-------+--------+---------
+  1  | Café americano     | 2     | 35.00  | 70.00   
+  8  | Pan dulce (concha) | 1     | 22.00  | 22.00   
+  6  | Frappé de moka     | 1     | 62.00  | 62.00   
+  Total estimado: 154.00
+  [A] Agregar  [Q] Quitar  [L] Ver catálogo  [C] Continuar  [X] Cancelar
+  Opción: 
+  Borrador · LOCAL · Mesa 3
+  ID | Producto           | Cant. | Precio | Subtotal
+  ---+--------------------+-------+--------+---------
+  1  | Café americano     | 2     | 35.00  | 70.00   
+  8  | Pan dulce (concha) | 1     | 22.00  | 22.00   
+  6  | Frappé de moka     | 1     | 62.00  | 62.00   
+  Total estimado: 154.00
+¿Confirmar la orden? Se aplicará el precio vigente del catálogo (s/n): 
+  ✔ Orden #9 registrada en estado RECIBIDA.
+
+  ORDEN #9   Fecha: 2026-11-27 09:17:36   Modalidad: LOCAL   Mesa: 3
+  Estado: RECIBIDA   Cobro: PENDIENTE DE COBRO
+  Producto           | Cant. | Precio aplicado | Subtotal
+  -------------------+-------+-----------------+---------
+  Café americano     | 2     | 35.00           | 70.00   
+  Frappé de moka     | 1     | 62.00           | 62.00   
+  Pan dulce (concha) | 1     | 22.00           | 22.00   
+  TOTAL: 154.00
+  Pago: PENDIENTE DE COBRO
+
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción:   # | Fecha               | Modalidad | Mesa | Estado         | Cobro              | Piezas | Total 
+  --+---------------------+-----------+------+----------------+--------------------+--------+-------
+  6 | 2026-11-26 17:45:00 | LOCAL     | 2    | LISTA          | PAGADA             | 2      | 62.00 
+  7 | 2026-11-26 18:10:00 | LLEVAR    | -    | RECIBIDA       | PENDIENTE DE COBRO | 2      | 60.00 
+  8 | 2026-11-26 18:20:00 | LOCAL     | 4    | EN_PREPARACION | PENDIENTE DE COBRO | 2      | 110.00
+  9 | 2026-11-27 09:17:36 | LOCAL     | 3    | RECIBIDA       | PENDIENTE DE COBRO | 4      | 154.00
+Número de orden:   Estado actual: RECIBIDA  → siguiente: EN_PREPARACION
+   1. RECIBIDA
+   2. EN_PREPARACION
+   3. LISTA
+   4. ENTREGADA
+   5. CANCELADA
+Nuevo estado: 
+  ✔ Orden #9 ahora está EN_PREPARACION.
+
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción:   # | Fecha               | Modalidad | Mesa | Estado         | Cobro              | Piezas | Total 
+  --+---------------------+-----------+------+----------------+--------------------+--------+-------
+  6 | 2026-11-26 17:45:00 | LOCAL     | 2    | LISTA          | PAGADA             | 2      | 62.00 
+  7 | 2026-11-26 18:10:00 | LLEVAR    | -    | RECIBIDA       | PENDIENTE DE COBRO | 2      | 60.00 
+  8 | 2026-11-26 18:20:00 | LOCAL     | 4    | EN_PREPARACION | PENDIENTE DE COBRO | 2      | 110.00
+  9 | 2026-11-27 09:17:36 | LOCAL     | 3    | EN_PREPARACION | PENDIENTE DE COBRO | 4      | 154.00
+Número de orden:   Estado actual: EN_PREPARACION  → siguiente: LISTA
+   1. RECIBIDA
+   2. EN_PREPARACION
+   3. LISTA
+   4. ENTREGADA
+   5. CANCELADA
+Nuevo estado: 
+  ✔ Orden #9 ahora está LISTA.
+
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción:   # | Fecha               | Modalidad | Mesa | Estado         | Cobro              | Piezas | Total 
+  --+---------------------+-----------+------+----------------+--------------------+--------+-------
+  6 | 2026-11-26 17:45:00 | LOCAL     | 2    | LISTA          | PAGADA             | 2      | 62.00 
+  7 | 2026-11-26 18:10:00 | LLEVAR    | -    | RECIBIDA       | PENDIENTE DE COBRO | 2      | 60.00 
+  8 | 2026-11-26 18:20:00 | LOCAL     | 4    | EN_PREPARACION | PENDIENTE DE COBRO | 2      | 110.00
+  9 | 2026-11-27 09:17:36 | LOCAL     | 3    | LISTA          | PENDIENTE DE COBRO | 4      | 154.00
+Número de orden:   Estado actual: LISTA  → siguiente: ENTREGADA
+   1. RECIBIDA
+   2. EN_PREPARACION
+   3. LISTA
+   4. ENTREGADA
+   5. CANCELADA
+Nuevo estado: 
+  ✖ No se pudo completar la operación: No se puede entregar la orden: falta registrar el pago.
+
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción: Número de orden:   Total a cobrar de la orden #9: 154.00   (PENDIENTE DE COBRO)
+Importe recibido [154.00]:    1. EFECTIVO
+   2. TARJETA
+   3. TRANSFERENCIA
+Método de pago: 
+  ✔ Pago #7 registrado. La orden #9 quedó PAGADA.
+
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción:   # | Fecha               | Modalidad | Mesa | Estado         | Cobro              | Piezas | Total 
+  --+---------------------+-----------+------+----------------+--------------------+--------+-------
+  6 | 2026-11-26 17:45:00 | LOCAL     | 2    | LISTA          | PAGADA             | 2      | 62.00 
+  7 | 2026-11-26 18:10:00 | LLEVAR    | -    | RECIBIDA       | PENDIENTE DE COBRO | 2      | 60.00 
+  8 | 2026-11-26 18:20:00 | LOCAL     | 4    | EN_PREPARACION | PENDIENTE DE COBRO | 2      | 110.00
+  9 | 2026-11-27 09:17:36 | LOCAL     | 3    | LISTA          | PAGADA             | 4      | 154.00
+Número de orden:   Estado actual: LISTA  → siguiente: ENTREGADA
+   1. RECIBIDA
+   2. EN_PREPARACION
+   3. LISTA
+   4. ENTREGADA
+   5. CANCELADA
+Nuevo estado: 
+  ✔ Orden #9 ahora está ENTREGADA.
+
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción: 
+------------------------------------------------------------------------
+  CONSULTAR ÓRDENES
+------------------------------------------------------------------------
+  1. Ver detalle de una orden
+  2. Órdenes pendientes (recibidas, en preparación o listas)
+  3. Buscar por número
+  4. Buscar por fecha
+  5. Buscar por estado
+  6. Buscar por modalidad
+  0. Volver
+Seleccione una opción: Número de orden: 
+  ORDEN #9   Fecha: 2026-11-27 09:17:36   Modalidad: LOCAL   Mesa: 3
+  Estado: ENTREGADA   Cobro: PAGADA
+  Producto           | Cant. | Precio aplicado | Subtotal
+  -------------------+-------+-----------------+---------
+  Café americano     | 2     | 35.00           | 70.00   
+  Frappé de moka     | 1     | 62.00           | 62.00   
+  Pan dulce (concha) | 1     | 22.00           | 22.00   
+  TOTAL: 154.00
+  Pago #7: 154.00 · EFECTIVO · 2026-11-27 09:17:36
+
+------------------------------------------------------------------------
+  CONSULTAR ÓRDENES
+------------------------------------------------------------------------
+  1. Ver detalle de una orden
+  2. Órdenes pendientes (recibidas, en preparación o listas)
+  3. Buscar por número
+  4. Buscar por fecha
+  5. Buscar por estado
+  6. Buscar por modalidad
+  0. Volver
+Seleccione una opción: 
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción: 
+------------------------------------------------------------------------
+  INFORMES
+------------------------------------------------------------------------
+  1. Ingresos de un día
+  2. Ingresos por intervalo de fechas
+  3. Productos más vendidos en un periodo
+  4. Total de una orden
+  5. Órdenes pendientes
+  0. Volver
+Seleccione una opción: Fecha AAAA-MM-DD [2026-11-27]: 
+  Ingresos del 2026-11-27: 154.00
+
+------------------------------------------------------------------------
+  INFORMES
+------------------------------------------------------------------------
+  1. Ingresos de un día
+  2. Ingresos por intervalo de fechas
+  3. Productos más vendidos en un periodo
+  4. Total de una orden
+  5. Órdenes pendientes
+  0. Volver
+Seleccione una opción: Desde AAAA-MM-DD [2026-11-27]: Hasta AAAA-MM-DD [2026-11-27]:   Fecha      | Pagos | Efectivo | Tarjeta | Transferencia | Total 
+  -----------+-------+----------+---------+---------------+-------
+  2026-11-24 | 3     | 92.00    | 113.00  | 237.00        | 442.00
+  2026-11-25 | 2     | 161.00   | 102.00  | 0.00          | 263.00
+  2026-11-26 | 1     | 62.00    | 0.00    | 0.00          | 62.00 
+  2026-11-27 | 1     | 154.00   | 0.00    | 0.00          | 154.00
+  TOTAL DEL PERIODO 2026-11-24 a 2026-11-27: 921.00
+
+------------------------------------------------------------------------
+  INFORMES
+------------------------------------------------------------------------
+  1. Ingresos de un día
+  2. Ingresos por intervalo de fechas
+  3. Productos más vendidos en un periodo
+  4. Total de una orden
+  5. Órdenes pendientes
+  0. Volver
+Seleccione una opción: Desde AAAA-MM-DD [2026-11-27]: Hasta AAAA-MM-DD [2026-11-27]:   ID | Producto                  | Cantidad vendida | Importe
+  ---+---------------------------+------------------+--------
+  1  | Café americano            | 7                | 245.00 
+  6  | Frappé de moka            | 3                | 186.00 
+  8  | Pan dulce (concha)        | 3                | 66.00  
+  13 | Rosca (rebanada)          | 2                | 64.00  
+  9  | Cuernito                  | 2                | 56.00  
+  10 | Sándwich de jamón y queso | 1                | 65.00  
+  14 | Smoothie de mango         | 1                | 58.00  
+  11 | Bagel con queso crema     | 1                | 55.00  
+  2  | Capuchino                 | 1                | 48.00  
+  3  | Té chai                   | 1                | 40.00  
+  12 | Ponche navideño           | 1                | 38.00  
+
+------------------------------------------------------------------------
+  INFORMES
+------------------------------------------------------------------------
+  1. Ingresos de un día
+  2. Ingresos por intervalo de fechas
+  3. Productos más vendidos en un periodo
+  4. Total de una orden
+  5. Órdenes pendientes
+  0. Volver
+Seleccione una opción: 
+------------------------------------------------------------------------
+  MENÚ PRINCIPAL
+------------------------------------------------------------------------
+  1. Categorías
+  2. Productos (catálogo)
+  3. Crear orden
+  4. Consultar / buscar órdenes
+  5. Corregir orden (solo RECIBIDA)
+  6. Actualizar estado de una orden
+  7. Registrar pago
+  8. Informes
+  0. Salir
+Seleccione una opción: 
+  Hasta luego.
+
