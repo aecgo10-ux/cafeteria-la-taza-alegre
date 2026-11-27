@@ -1,0 +1,10 @@
+# Configuración local y secretos
+config.ini
+.env
+*.local.sql
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
