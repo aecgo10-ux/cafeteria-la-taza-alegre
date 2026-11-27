@@ -19,15 +19,15 @@
 
 [P02] Aprobada
 CURRENT_USER() = cafeteria_app@localhost
-  GRANT USAGE ON *.* TO `cafeteria_app`@`localhost` IDENTIFIED BY PASSWORD '***'
+  GRANT USAGE ON *.* TO `cafeteria_app`@`localhost`
   GRANT EXECUTE ON `cafeteria_taza_alegre`.* TO `cafeteria_app`@`localhost`
-  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_orden_resumen` TO `cafeteria_app`@`localhost`
-  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_orden_detalle` TO `cafeteria_app`@`localhost`
-  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_ordenes_pendientes` TO `cafeteria_app`@`localhost`
-  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_ingresos_diarios` TO `cafeteria_app`@`localhost`
-  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_categorias` TO `cafeteria_app`@`localhost`
-  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_productos_vendidos` TO `cafeteria_app`@`localhost`
   GRANT SELECT ON `cafeteria_taza_alegre`.`vw_catalogo` TO `cafeteria_app`@`localhost`
+  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_categorias` TO `cafeteria_app`@`localhost`
+  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_ingresos_diarios` TO `cafeteria_app`@`localhost`
+  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_orden_detalle` TO `cafeteria_app`@`localhost`
+  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_orden_resumen` TO `cafeteria_app`@`localhost`
+  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_ordenes_pendientes` TO `cafeteria_app`@`localhost`
+  GRANT SELECT ON `cafeteria_taza_alegre`.`vw_productos_vendidos` TO `cafeteria_app`@`localhost`
   Leer otra base (mysql.user): DENEGADO -> La cuenta de la aplicación no tiene permiso para esa operación.
   Leer tabla base sin vista (producto): DENEGADO -> La cuenta de la aplicación no tiene permiso para esa operación.
   Modificar tabla base directamente: DENEGADO -> La cuenta de la aplicación no tiene permiso para esa operación.
@@ -58,13 +58,13 @@ sp_producto_insertar -> id 15, precio 42.00; sp_producto_actualizar -> precio 45
   Orden histórica #3 conserva: Smoothie de mango x1 a 58.00; total orden 3 = 237.00
 
 [P07] Aprobada
-  Orden #9: LOCAL mesa 6 estado RECIBIDA
+  Orden #10: LOCAL mesa 6 estado RECIBIDA
   Capuchino x2 @ 48.00 = 96.00
   Cuernito x3 @ 28.00 = 84.00
   Total = 180.00 (esperado 180.00)
 
 [P08] Aprobada
-  Orden #10: modalidad LLEVAR, mesa None, total 18.00
+  Orden #11: modalidad LLEVAR, mesa None, total 18.00
 
 [P09] Aprobada
   LOCAL sin mesa (Python): Para consumir en el local se debe indicar un número de mesa válido.
@@ -73,16 +73,16 @@ sp_producto_insertar -> id 15, precio 42.00; sp_producto_actualizar -> precio 45
   Cantidad cero (SP directo): La cantidad de cada producto debe ser un número entero mayor que cero.
   Cantidad negativa (SP directo): La cantidad de cada producto debe ser un número entero mayor que cero.
   Cantidad negativa (Python): La cantidad de cada producto debe ser mayor que cero.
-  Órdenes antes/después: 10/10
+  Órdenes antes/después: 11/11
 
 [P10] Aprobada
   Catálogo Capuchino: 48.00 -> 52.00
-  Orden #9 conserva Capuchino a 48.00; total 180.00 -> 180.00
+  Orden #10 conserva Capuchino a 48.00; total 180.00 -> 180.00
 
 [P11] Aprobada
   Fuente: SELECT * FROM vw_orden_resumen / vw_orden_detalle WHERE id_orden = %s
 
-  ORDEN #9   Fecha: 2026-11-27 09:17:58   Modalidad: LOCAL   Mesa: 6
+  ORDEN #10   Fecha: 2026-11-27 09:55:28   Modalidad: LOCAL   Mesa: 6
   Estado: RECIBIDA   Cobro: PENDIENTE DE COBRO
   Producto  | Cant. | Precio aplicado | Subtotal
   ----------+-------+-----------------+---------
@@ -103,22 +103,22 @@ sp_producto_insertar -> id 15, precio 42.00; sp_producto_actualizar -> precio 45
   Después de ENTREGADA -> LISTA: La orden está ENTREGADA y ya no puede cambiar de estado.
 
 [P13] Aprobada
-  Orden #9 EN_PREPARACION, intento de cambiar cantidades: La orden ya está en estado EN_PREPARACION y no se puede editar; solo se corrigen órdenes RECIBIDAS.
+  Orden #10 EN_PREPARACION, intento de cambiar cantidades: La orden ya está en estado EN_PREPARACION y no se puede editar; solo se corrigen órdenes RECIBIDAS.
   Detalle sin cambios: Capuchino x2, Cuernito x3
-  (Control) Orden #10 RECIBIDA sí se corrigió: total ahora 58.00
+  (Control) Orden #11 RECIBIDA sí se corrigió: total ahora 58.00
 
 [P14] Aprobada
-  Orden #9: cobro antes 'PENDIENTE DE COBRO' -> sp_pago_registrar -> pago #8
+  Orden #10: cobro antes 'PENDIENTE DE COBRO' -> sp_pago_registrar -> pago #9
   trg_pago_ai marcó: pagada=1 ('PAGADA'), importe 180.00 TARJETA
 
 [P15] Aprobada
   Orden inexistente: No se puede pagar: la orden indicada no existe.
   Importe distinto (orden 7 total 60.00, paga 50.00): El importe (50.00) no coincide con el total de la orden (60.00).
-  Segundo pago a la orden #9: La orden ya tiene un pago registrado; no se admite un segundo pago.
-  Orden 7 sigue: PENDIENTE DE COBRO; pagos de la orden #9: 1
+  Segundo pago a la orden #10: La orden ya tiene un pago registrado; no se admite un segundo pago.
+  Orden 7 sigue: PENDIENTE DE COBRO; pagos de la orden #10: 1
 
 [P16] Aprobada
-  Orden #10 LISTA sin pago -> ENTREGADA: No se puede entregar la orden: falta registrar el pago.
+  Orden #11 LISTA sin pago -> ENTREGADA: No se puede entregar la orden: falta registrar el pago.
   Estado final: LISTA
 
 [P17] Aprobada
@@ -130,8 +130,8 @@ sp_producto_insertar -> id 15, precio 42.00; sp_producto_actualizar -> precio 45
   fn_ingresos_periodo(2026-01-01, 2026-01-31) = 0.00  (sin pagos)
   fn_total_orden(1) = 92.00  (manual 92.00)
   fn_total_orden(3) = 237.00  (manual 237.00)
-  fn_total_orden(9) = 180.00  (manual 180.00)
-  fn_ingresos_dia(hoy 2026-11-27) = 210.00  (pagos de prueba de hoy: 30.00 + 180.00 = 210.00)
+  fn_total_orden(10) = 180.00  (manual 180.00)
+  fn_ingresos_dia(hoy 2026-11-27) = 298.00  (previo 88.00 + pagos de prueba 30.00 + 180.00)
 
 [P18] Aprobada
   vw_ordenes_pendientes:
@@ -140,8 +140,8 @@ sp_producto_insertar -> id 15, precio 42.00; sp_producto_actualizar -> precio 45
   6  | 2026-11-26 17:45:00 | LOCAL     | 2    | LISTA          | PAGADA             | 2      | 62.00 
   7  | 2026-11-26 18:10:00 | LLEVAR    | -    | RECIBIDA       | PENDIENTE DE COBRO | 2      | 60.00 
   8  | 2026-11-26 18:20:00 | LOCAL     | 4    | EN_PREPARACION | PENDIENTE DE COBRO | 2      | 110.00
-  9  | 2026-11-27 09:17:58 | LOCAL     | 6    | EN_PREPARACION | PAGADA             | 5      | 180.00
-  10 | 2026-11-27 09:17:58 | LLEVAR    | -    | LISTA          | PENDIENTE DE COBRO | 3      | 58.00 
+  10 | 2026-11-27 09:55:28 | LOCAL     | 6    | EN_PREPARACION | PAGADA             | 5      | 180.00
+  11 | 2026-11-27 09:55:28 | LLEVAR    | -    | LISTA          | PENDIENTE DE COBRO | 3      | 58.00 
   vw_ingresos_diarios + fn_ingresos_periodo:
   Fecha      | Pagos | Efectivo | Tarjeta | Transferencia | Total 
   -----------+-------+----------+---------+---------------+-------
@@ -174,7 +174,7 @@ sp_producto_insertar -> id 15, precio 42.00; sp_producto_actualizar -> precio 45
   Orden con 3 productos, el 3º inexistente: El producto con id 424242 no existe.
   Orden con 2 productos, el 2º desactivado: El producto "Smoothie de mango" está desactivado y no puede agregarse a una orden.
   Pago con importe inválido: El importe (60.01) no coincide con el total de la orden (60.00).
-  Órdenes antes/después: 11/11; ingresos de hoy antes/después: 210.00/210.00; orden 7 pagada=0
+  Órdenes antes/después: 12/12; ingresos de hoy antes/después: 298.00/298.00; orden 7 pagada=0
 
 [P21] Aprobada
   Búsqueda producto "x' OR '1'='1": 0 resultados (no devuelve todo el catálogo)
@@ -184,9 +184,9 @@ sp_producto_insertar -> id 15, precio 42.00; sp_producto_actualizar -> precio 45
 
 [P22] Aprobada
   1ª ejecución: alta de categoría 'Prueba persistencia' y salida (0).
-  2ª ejecución (nuevo proceso): búsqueda de la categoría y de la orden #9:
+  2ª ejecución (nuevo proceso): búsqueda de la categoría y de la orden #10:
     8  | Prueba persistencia | 1      | 0         | 0.00       
-    9 | 2026-11-27 09:17:58 | LOCAL     | 6    | EN_PREPARACION | PAGADA | 5      | 180.00
+    10 | 2026-11-27 09:55:28 | LOCAL     | 6    | EN_PREPARACION | PAGADA | 5      | 180.00
 
 ============================================================
 P01: Aprobada
